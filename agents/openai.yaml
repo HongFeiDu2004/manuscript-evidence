@@ -1,0 +1,4 @@
+interface:
+  display_name: "手稿逐句查证"
+  short_description: "检索近五年高被引研究，逐句核对摘要，打包全文和缺失文献的 DOI"
+  default_prompt: "请用 $manuscript-evidence 逐句查证手稿，打包可获取的论文并列出缺失全文的 DOI。"
